@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "last_patcher_version": 10600,
+  "last_patcher_version": 10601,
   "profile_count": 3,
   "profile_1_package": "com.garena.game.mho",
   "profile_1_version": "1.0.11.0.3284123",
-  "profile_1_path": "profils/mho_asia_1.0.11.0.3284123.json",
-  "profile_1_sha256": "aa8c795757530c5277f7e7fd6df2649ff659514399e8bc6d7591ecbd7ecce654",
+  "profile_1_path": "profiles/mho_asia_1.0.11.0.3284123.json",
+  "profile_1_sha256": "cea551e94d31cc2a9a5fcafde2c38b75f6a35f23a16d1732163c4f20e66a79cf",
   "profile_2_package": "com.tencent.mhadv",
   "profile_2_version": "0.30.25.0.2828873",
-  "profile_2_path": "profils/mho_europe_0.30.25.0.2828873.json",
+  "profile_2_path": "profiles/mho_europe_0.30.25.0.2828873.json",
   "profile_2_sha256": "2cb061fe5c271bb88dfa2ddab0702931cf329573920b8607dc22855f79abcc72",
   "profile_3_package": "com.tencent.mhadv",
   "profile_3_version": "1.0.9.0.3308842",
-  "profile_3_path": "profils/mho_europe_1.0.9.0.3308842.json",
-  "profile_3_sha256": "71b8144ef3d4299e45d44ef1c2e53993aa3417e6afc11df8766969cafff53951"
+  "profile_3_path": "profiles/mho_europe_1.0.9.0.3308842.json",
+  "profile_3_sha256": "bf449a1d8cc7c503ffeb945a7243e94ad350365ea2d007e3387771ff4e38c057"
 }
