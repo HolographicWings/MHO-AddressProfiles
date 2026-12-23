@@ -1,0 +1,11 @@
+{
+	"min_patcher_version_code": 10702,
+	"advanced_hp15_default_enabled": true,
+	"mumu6.8.15.x-ovr_advanced_hp15_default_enabled": false,
+	"advanced_hp15_watcher_default_enabled": true,
+	"mumu6.8.15.x-ovr_advanced_hp15_watcher_default_enabled": false,
+	"renderer_patch_ready": true,
+	"advanced_renderer_default_enabled": true,
+	"advanced_renderer_watcher_default_enabled": true,
+	"default_install_abi_enabled": true
+}

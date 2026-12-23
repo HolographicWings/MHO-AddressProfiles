@@ -1,6 +1,8 @@
 {
   "schema": 1,
-  "last_patcher_version": 10701,
+  "last_patcher_version": 10702,
+  "global_path": "profiles/global.json",
+  "global_sha256": "f039a6208d6a8b9aa99c4f41800015b702c34ab6c58b3f4aea733c24a17d6807",
   "profile_count": 9,
   "profile_1_package": "com.garena.game.mho",
   "profile_1_version": "1.0.11.0.3284123",
